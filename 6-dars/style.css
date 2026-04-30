@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+*{
+margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    
+
+body{
+    background-color:#CD5D5D;
+}
+.container{
+    max-width: 90%;
+    margin: 0 auto;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    margin: 113px;
+    gap: 100px;
+}
+
+
+
+img{
+    width: 300px;
+}
+   .card{
+    background-color: black;
+    width: 300px;
+    margin: 166px ;
+   gap: 100px;
+    
+   }
+p{
+    color: white;
+}
+/* main{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    
+
+} */
+div{
+    max-width: 100%;
+    width: 400px;
+}
+.boxxx{
+    display: flex;
+    
+}
+
